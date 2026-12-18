@@ -1,6 +1,6 @@
 # A Final Unity
 
-A native Windows port of *Star Trek: The Next Generation - A Final Unity* (1995). The original DOS game runs here without DOSBox, rebuilt in C++ and SDL2 to play the way the original does.
+A native Windows port of *Star Trek: The Next Generation - A Final Unity* (1995). It runs without DOSBox.
 
 ## Download
 
@@ -15,8 +15,7 @@ To update, run the newer installer over the old one. You don't need to uninstall
 
 ## Saved games
 
-- Saves are kept in `%APPDATA%\AFU\saves`. Reinstalling, updating or uninstalling never removes them.
-- The Start menu has a **Saved games folder** shortcut that opens this folder.
+- Saves are kept in `%APPDATA%\AFU\saves` (paste that into the File Explorer address bar to open it). Reinstalling, updating or uninstalling never removes them.
 - **Original DOS saves:** copy `SAVEGAME.1` to `SAVEGAME.9` (and `SAVEGAME.IDX`, if you have it) into the saves folder. They show up in the game's load list.
 
 ## Requirements
