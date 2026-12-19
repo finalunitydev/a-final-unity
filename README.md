@@ -1,6 +1,6 @@
 # A Final Unity
 
-A multi-platform native port of *Star Trek: The Next Generation - A Final Unity* (1995). It runs without DOSBox, currently on Windows and Mac.
+A multi-platform native port of *Star Trek: The Next Generation - A Final Unity* (1995). It runs without DOSBox, currently on Windows, Mac and Linux (including Steam Deck).
 
 ## Download
 
@@ -23,12 +23,42 @@ Needs macOS 11 or newer, on an Intel or Apple-silicon Mac.
 
 To update, replace the app in Applications with the new one. Your saves stay where they are.
 
+## Install on Linux and Steam Deck
+
+Needs a 64-bit x86 Linux (Ubuntu 22.04 or newer, or similar).
+
+1. Download `A-Final-Unity-<version>-x86_64.AppImage`.
+2. Make it runnable: right-click it, **Properties > Permissions > Allow executing file as program**, or run `chmod +x A-Final-Unity-*.AppImage`.
+3. Double-click it to start.
+
+**Steam Deck:** in Desktop Mode do steps 1-2, then in Steam choose **Add a Game > Add a Non-Steam Game**, browse to the AppImage and add it. It then starts from Game Mode.
+
+To update, replace the AppImage with the new one. Your saves stay where they are.
+
+## Playing with a controller
+
+An Xbox-style controller works on every platform, and the Steam Deck's own controls work the same way. The controller moves the mouse pointer:
+
+| Control | Does |
+|---|---|
+| Left stick | move the pointer |
+| Right stick | move the pointer slowly, for small targets |
+| D-pad | move the pointer one step |
+| A | left click (hold to drag) |
+| B | right click |
+| X, Start or Back | Esc (opens the options menu) |
+| Y | when typing a save name: save |
+
+When you type a save name, B deletes a letter. On Steam Deck the on-screen keyboard opens for the name.
+
+On Steam Deck, ROG Ally, Legion Go and MSI Claw the game starts in full screen. F11 switches between window and full screen, and the game remembers your choice.
+
 ## Saved games
 
-| | Windows | Mac |
-|---|---|---|
-| Saves folder | `%APPDATA%\AFU\saves` | `~/Library/Application Support/AFU/saves` |
-| How to open it | paste the path into the File Explorer address bar | in Finder, **Go > Go to Folder** and paste the path |
+| | Windows | Mac | Linux |
+|---|---|---|---|
+| Saves folder | `%APPDATA%\AFU\saves` | `~/Library/Application Support/AFU/saves` | `~/.local/share/AFU/saves` |
+| How to open it | paste the path into the File Explorer address bar | in Finder, **Go > Go to Folder** and paste the path | in the file manager, press Ctrl+L and paste the path |
 
 Updating or reinstalling never removes saves.
 
@@ -37,7 +67,7 @@ Updating or reinstalling never removes saves.
 ## Reporting problems
 
 Open an [issue](../../issues) and include:
-- the version from the window title, and whether you're on Windows or Mac;
+- the version from the window title, and whether you're on Windows, Mac or Linux;
 - what you did;
 - what happened, and what the original game does in the same place (if you know).
 
