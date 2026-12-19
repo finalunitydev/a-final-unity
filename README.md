@@ -1,6 +1,6 @@
 # A Final Unity
 
-A native port of *Star Trek: The Next Generation - A Final Unity* (1995) for Windows and Mac. It runs without DOSBox.
+A multi-platform native port of *Star Trek: The Next Generation - A Final Unity* (1995). It runs without DOSBox, currently on Windows and Mac.
 
 ## Download
 
