@@ -1,6 +1,6 @@
 # A Final Unity
 
-A multi-platform native port of *Star Trek: The Next Generation - A Final Unity* (1995). It runs without DOSBox, currently on Windows, Mac and Linux (including Steam Deck).
+A multi-platform native port of *Star Trek: The Next Generation - A Final Unity* (1995). It runs without DOSBox, currently on Windows, Mac, Linux (including Steam Deck) and Android.
 
 ## Download
 
@@ -35,6 +35,26 @@ Needs a 64-bit x86 Linux (Ubuntu 22.04 or newer, or similar).
 
 To update, replace the AppImage with the new one. Your saves stay where they are.
 
+## Install on Android
+
+Needs Android 7 or newer on a 64-bit phone or tablet, and about 1.6 GB of free space.
+
+1. On the phone, download `A-Final-Unity-<version>-android.apk`.
+2. Open it. Android asks you to allow installs from your browser or file manager the first time: allow it, then tap **Install**. The app is not from a store, so Play Protect may warn you. Choose **Install anyway**.
+3. Start **A Final Unity**. The first start unpacks the game files, which takes a few minutes.
+
+Touch controls (still being improved):
+
+| Touch | Does |
+|---|---|
+| Tap | left click |
+| Long press | right click |
+| Drag | move the pointer |
+| Double tap during a film | skip the film |
+| Back button | Esc (opens the options menu) |
+
+To update, install the newer APK over the old one. Your saves stay. Uninstalling the app removes its saves.
+
 ## Playing with a controller
 
 An Xbox-style controller works on every platform, and the Steam Deck's own controls work the same way. The controller moves the mouse pointer:
@@ -60,14 +80,14 @@ On Steam Deck, ROG Ally, Legion Go and MSI Claw the game starts in full screen. 
 | Saves folder | `%APPDATA%\AFU\saves` | `~/Library/Application Support/AFU/saves` | `~/.local/share/AFU/saves` |
 | How to open it | paste the path into the File Explorer address bar | in Finder, **Go > Go to Folder** and paste the path | in the file manager, press Ctrl+L and paste the path |
 
-Updating or reinstalling never removes saves.
+Updating or reinstalling never removes saves. On Android the saves are inside the app and cannot be opened from a file manager.
 
 **Original DOS saves:** copy `SAVEGAME.1` to `SAVEGAME.9` (and `SAVEGAME.IDX`, if you have it) into the saves folder. They show up in the game's load list.
 
 ## Reporting problems
 
 Open an [issue](../../issues) and include:
-- the version from the window title, and whether you're on Windows, Mac or Linux;
+- the version from the window title, and whether you're on Windows, Mac, Linux or Android;
 - what you did;
 - what happened, and what the original game does in the same place (if you know).
 
