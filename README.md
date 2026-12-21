@@ -1,6 +1,6 @@
 # A Final Unity
 
-A multi-platform native port of *Star Trek: The Next Generation - A Final Unity* (1995). It runs without DOSBox, currently on Windows, Mac, Linux (including Steam Deck) and Android.
+A multi-platform native port of *Star Trek: The Next Generation - A Final Unity* (1995). It runs without DOSBox, currently on Windows, Mac, Linux (including Steam Deck), Android and iPhone/iPad.
 
 ## Download
 
@@ -51,9 +51,25 @@ Touch controls (still being improved):
 | Long press | right click |
 | Drag | move the pointer |
 | Double tap during a film | skip the film |
+| Two-finger tap | Esc (same as the Back button) |
 | Back button | Esc (opens the options menu) |
 
 To update, install the newer APK over the old one. Your saves stay. Uninstalling the app removes its saves.
+
+## Install on iPhone and iPad (sideload, untested)
+
+The iPhone version is not in the App Store and is not signed, so you sign it yourself with your own (free) Apple ID. You need a Windows PC or a Mac and a USB cable. On Windows, first install iTunes and iCloud from Apple's website (not the Microsoft Store versions).
+
+1. Download `A-Final-Unity-<version>-ios-unsigned.ipa` to the computer.
+2. Install **Sideloadly** (or **AltStore** with AltServer) on the computer, plug in the iPhone and tap **Trust** on the phone.
+3. In Sideloadly, drag the `.ipa` in, enter your Apple ID and click **Start**. A spare Apple ID is a good idea.
+4. On the iPhone: **Settings > General > VPN & Device Management**, tap your Apple ID and tap **Trust**.
+5. On iOS 16 or newer: **Settings > Privacy & Security > Developer Mode**, turn it on and let the phone restart.
+6. Start **A Final Unity**.
+
+With a free Apple ID the app stops opening after 7 days. Run Sideloadly again with the same Apple ID to renew it, and your saves stay. AltStore renews by itself over Wi-Fi when AltServer runs on the computer. Deleting the app deletes its saves. You can copy them out from the **Files** app, under **On My iPhone** (or **On My iPad**) **> A Final Unity > AFU > saves**.
+
+Touch controls are the same as on Android. Two fingers tap = Esc, because there is no Back button.
 
 ## Playing with a controller
 
@@ -80,14 +96,14 @@ On Steam Deck, ROG Ally, Legion Go and MSI Claw the game starts in full screen. 
 | Saves folder | `%APPDATA%\AFU\saves` | `~/Library/Application Support/AFU/saves` | `~/.local/share/AFU/saves` |
 | How to open it | paste the path into the File Explorer address bar | in Finder, **Go > Go to Folder** and paste the path | in the file manager, press Ctrl+L and paste the path |
 
-Updating or reinstalling never removes saves. On Android the saves are inside the app and cannot be opened from a file manager.
+Updating or reinstalling never removes saves. On Android the saves are inside the app and cannot be opened from a file manager. On iPhone and iPad they are in the Files app under **On My iPhone** (or **On My iPad**) **> A Final Unity > AFU > saves**, and deleting the app deletes them.
 
 **Original DOS saves:** copy `SAVEGAME.1` to `SAVEGAME.9` (and `SAVEGAME.IDX`, if you have it) into the saves folder. They show up in the game's load list.
 
 ## Reporting problems
 
 Open an [issue](../../issues) and include:
-- the version from the window title, and whether you're on Windows, Mac, Linux or Android;
+- the version from the window title, and whether you're on Windows, Mac, Linux, Android or iPhone/iPad;
 - what you did;
 - what happened, and what the original game does in the same place (if you know).
 
