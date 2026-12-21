@@ -37,7 +37,7 @@ To update, replace the AppImage with the new one. Your saves stay where they are
 
 ## Install on Android
 
-Needs Android 7 or newer on a 64-bit phone or tablet, and about 1.6 GB of free space.
+Needs Android 7 or newer on a 64-bit phone or tablet, and about 1.4 GB of free space.
 
 1. On the phone, download `A-Final-Unity-<version>-android.apk`.
 2. Open it. Android asks you to allow installs from your browser or file manager the first time: allow it, then tap **Install**. The app is not from a store, so Play Protect may warn you. Choose **Install anyway**.
@@ -50,7 +50,7 @@ Touch controls (still being improved):
 | Tap | left click |
 | Long press | right click |
 | Drag | move the pointer |
-| Double tap during a film | skip the film |
+| Double tap during a film, the logo or the credits | skip it (same as Esc) |
 | Two-finger tap | Esc (same as the Back button) |
 | Back button | Esc (opens the options menu) |
 
