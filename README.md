@@ -47,11 +47,16 @@ Touch controls (still being improved):
 
 | Touch | Does |
 |---|---|
-| Tap | left click |
-| Long press | right click |
-| Drag | move the pointer |
-| Double tap during a film, the logo or the credits | skip it (same as Esc) |
-| Two-finger tap | Esc (same as the Back button) |
+| Tap | left click; a tap that just misses a small target hits it |
+| Hold a finger while the crew walks (away missions) | run until you lift it; with the walk action, holding also starts the walk |
+| Drag | aim: the pointer moves above your finger, and lifting the finger clicks |
+| Drag a list, text or the inventory bar | scroll it |
+| Swipe on the open tricorder | up or down: turn the page; sideways: next or previous reading |
+| Double tap during a film, the logo, the legal screen or the credits | skip it (same as Esc) |
+| Second tap while the crew walks (away missions) | run |
+| Two-finger tap | Esc; on away missions: the next action (look, use, talk, walk) |
+| Second finger while aiming (away missions) | change the action |
+| Drag a held item to the inventory bar (away missions) | put it back |
 | Back button | Esc (opens the options menu) |
 
 To update, install the newer APK over the old one. Your saves stay. Uninstalling the app removes its saves.
