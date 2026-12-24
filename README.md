@@ -60,7 +60,7 @@ Touch controls (still being improved):
 | Two-finger tap | Esc; on away missions: the next action (look, use, talk, walk) |
 | Second finger while aiming (away missions) | change the action |
 | Drag a held item to the inventory bar (away missions) | put it back |
-| Three-finger tap | voice filter: off, soft or strong (starts at soft on Android, off on iPhone and iPad) |
+| Three-finger tap | voice filter: off, soft or strong (starts at soft) |
 | Back button | Esc (opens the options menu) |
 
 To update, install the newer APK over the old one. Your saves stay. Uninstalling the app removes its saves.
