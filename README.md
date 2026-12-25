@@ -48,7 +48,8 @@ Touch controls (still being improved):
 | Touch | Does |
 |---|---|
 | Tap | left click; a tap that just misses a small target hits it |
-| Hold a finger while the crew walks (away missions) | run until you lift it; with the walk action, holding also starts the walk |
+| Hold a finger while the crew walks (away missions) | run until you lift it |
+| Hold a finger while the crew stands (away missions) | walk action: walk there, running until you lift it; other actions: the action icon appears above your finger, and lifting it acts there |
 | Drag | aim: the pointer moves above your finger, and lifting the finger clicks |
 | Drag a list, text or the inventory bar | scroll it |
 | Tap another inventory item while holding one (away missions) | swap them |
@@ -56,9 +57,11 @@ Touch controls (still being improved):
 | Drag a power bar in Engineering | slide it |
 | Swipe on the open tricorder | up or down: turn the page; sideways: next or previous reading |
 | Double tap during a film, the logo, the legal screen or the credits | skip it (same as Esc) |
+| Double tap while a tune or a spoken line holds up the game | skip it |
+| Tap while someone speaks | skip the line; dragging or holding a finger does not skip it |
 | Second tap while the crew walks (away missions) | run |
-| Two-finger tap | Esc; on away missions: the next action (look, use, talk, walk) |
-| Second finger while aiming (away missions) | change the action |
+| Two-finger tap | Esc; on away missions: the next action (look, use, talk, walk), or puts back the item you hold |
+| Second finger while aiming (away missions) | tap or swipe: change the action |
 | Drag a held item to the inventory bar (away missions) | put it back |
 | Three-finger tap | voice filter: off, soft or strong (starts at soft) |
 | Back button | Esc (opens the options menu) |
