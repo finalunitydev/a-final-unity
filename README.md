@@ -2,6 +2,23 @@
 
 A multi-platform native port of *Star Trek: The Next Generation - A Final Unity* (1995). It runs without DOSBox, currently on Windows, Mac, Linux (including Steam Deck), Android and iPhone/iPad.
 
+## Our mission
+
+To recreate *Star Trek: The Next Generation - A Final Unity* (1995) as an identical copy in a new engine, and to make it playable on as many platforms as possible.
+
+Today the only way to play the original is inside a DOS emulator such as DOSBox. That means finding and mounting a CD image, editing configuration files, and tuning the emulated speed by hand until the game neither crawls nor races. Even then the 1995 game's own crashes and freezes are still there, and there is no practical way to play on a phone or tablet. This port needs none of that: install it and play. It runs natively on Windows, Mac, Linux, Android and iOS.
+
+**What this project is:**
+- **An identical copy.** Every scene, conversation, puzzle and battle is checked against the original game running side by side. If ours plays differently, we treat it as a bug.
+- **The original art, sound and story,** exactly as they shipped in 1995.
+- **The original's bugs fixed.** Crashes, freezes, dead ends and glitches in the 1995 game, such as pops in the audio, are repaired, so a playthrough can always be finished. Everything that worked in the original is left exactly as it was.
+
+**What this project is not:**
+- It is not a remake or a remaster.
+- It is not an AI-upscaled, AI-"enhanced" version of the game. No regenerated graphics, no new voices, no added features beyond what a platform needs, such as touch controls. We are not interested in making an AI slop version of a game we love.
+
+This is a fan project. It is not affiliated with or endorsed by the owners of Star Trek or the original game.
+
 ## Download
 
 Get the newest version from [Releases](../../releases). Versions marked **Pre-release** are release candidates for testing.
