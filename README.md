@@ -70,6 +70,7 @@ Touch controls (still being improved):
 | Drag | aim: the pointer moves above your finger, and lifting the finger clicks |
 | Drag a list, text or the inventory bar | scroll it |
 | Tap another inventory item while holding one (away missions) | swap them |
+| Press and hold an item in the inventory bar (away missions) | pick it up; it shows above your finger |
 | Drag an item along the inventory bar onto another | combine them |
 | Drag a power bar in Engineering | slide it |
 | Swipe on the open tricorder | up or down: turn the page; sideways: next or previous reading |
@@ -77,8 +78,8 @@ Touch controls (still being improved):
 | Double tap while a tune or a spoken line holds up the game | skip it |
 | Tap while someone speaks | skip the line; dragging or holding a finger does not skip it |
 | Second tap while the crew walks (away missions) | run |
-| Two-finger tap | Esc; on away missions: the next action (look, use, talk, walk), or puts back the item you hold |
-| Second finger while aiming (away missions) | tap or swipe: change the action |
+| Two-finger tap | Esc; on away missions: puts back the item you hold, or closes an open menu or line |
+| Hold one finger, then tap or swipe with a second (away missions) | change the action (look, use, talk, walk) |
 | Drag a held item to the inventory bar (away missions) | put it back |
 | Three-finger tap | voice filter: off, soft or strong (starts at soft) |
 | Back button | Esc (opens the options menu) |
