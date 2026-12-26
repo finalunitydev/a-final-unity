@@ -82,6 +82,7 @@ Touch controls (still being improved):
 | Hold one finger, then tap or swipe with a second (away missions) | change the action (look, use, talk, walk) |
 | Drag a held item to the inventory bar (away missions) | put it back |
 | Three-finger tap | voice filter: off, soft or strong (starts at soft) |
+| Swipe up from the bottom edge | leaves the app, as in any app; the game ignores it |
 | Back button | Esc (opens the options menu) |
 
 To update, install the newer APK over the old one. Your saves stay. Uninstalling the app removes its saves.
@@ -108,16 +109,23 @@ An Xbox-style controller works on every platform, and the Steam Deck's own contr
 | Control | Does |
 |---|---|
 | Left stick | move the pointer |
-| Right stick | move the pointer slowly, for small targets |
+| Right stick | move the pointer slowly, for small targets; in Tactical: steer the ship |
 | D-pad | move the pointer one step |
 | A | left click (hold to drag) |
 | B | right click |
 | X, Start or Back | Esc (opens the options menu) |
 | Y | when typing a save name: save |
+| RT / LT (Tactical) | faster / slower |
+| LB / RB (Tactical) | roll the ship |
+| Press the right stick (Tactical) | stop the ship |
 
 When you type a save name, B deletes a letter. On Steam Deck the on-screen keyboard opens for the name.
 
 On Steam Deck, ROG Ally, Legion Go and MSI Claw the game starts in full screen. F11 switches between window and full screen, and the game remembers your choice.
+
+## Dialogue text
+
+The text of spoken lines starts turned off. To read along, open the options menu (Esc) and click **TEXT**. The game remembers your choice.
 
 ## Saved games
 
