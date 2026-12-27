@@ -25,8 +25,14 @@ Get the newest version from [Releases](../../releases). Versions marked **Pre-re
 
 ## Install on Windows
 
-1. Run `afu-setup-<version>.exe`. It installs to `Program Files\A Final Unity` and needs administrator rights.
-2. Start **A Final Unity** from the Start menu. The version shows in the window title.
+The installer is not signed, so Windows does not know who made it and warns you before it runs. Get it only from the Releases page here. The checksums and virus scan results are in the release notes.
+
+1. Download `afu-setup-<version>.exe`. If the browser says the file is not commonly downloaded, choose to keep it (in Edge: the **...** menu next to the download, then **Keep**).
+2. Run it. If a blue **Windows protected your PC** window appears, click **More info**, then **Run anyway**.
+3. Windows asks whether to allow an app from an **unknown publisher** to make changes. Click **Yes**. The game installs to `Program Files\A Final Unity`, which needs administrator rights.
+4. Start **A Final Unity** from the Start menu. The version shows in the window title.
+
+If there is no **Run anyway** button, Smart App Control may be on (Windows 11: **Windows Security > App & browser control**). It blocks unsigned apps.
 
 To update, run the newer installer over the old one. You don't need to uninstall first.
 
