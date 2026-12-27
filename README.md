@@ -60,6 +60,8 @@ Needs Android 7 or newer on a 64-bit phone or tablet, and about 1.4 GB of free s
 2. Open it. Android asks you to allow installs from your browser or file manager the first time: allow it, then tap **Install**. The app is not from a store, so Play Protect may warn you. Choose **Install anyway**.
 3. Start **A Final Unity**. The first start unpacks the game files, which takes a few minutes.
 
+The game starts whichever way you hold the phone and turns with it; sideways gives the bigger picture. A controller can be used together with touch.
+
 Touch controls (still being improved):
 
 | Touch | Does |
@@ -72,7 +74,7 @@ Touch controls (still being improved):
 | Tap another inventory item while holding one (away missions) | swap them |
 | Press and hold an item in the inventory bar (away missions) | pick it up; it shows above your finger |
 | Drag an item along the inventory bar onto another | combine them |
-| Drag a power bar in Engineering | slide it |
+| Drag a power bar in Engineering or the phaser bar in Tactical | slide it |
 | Swipe on the open tricorder | up or down: turn the page; sideways: next or previous reading |
 | Double tap during a film, the logo, the legal screen or the credits | skip it (same as Esc) |
 | Double tap while a tune or a spoken line holds up the game | skip it |
