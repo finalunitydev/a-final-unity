@@ -75,6 +75,7 @@ Touch controls (still being improved):
 | Press and hold an item in the inventory bar (away missions) | pick it up; it shows above your finger |
 | Drag an item along the inventory bar onto another | combine them |
 | Drag a power bar in Engineering or the phaser bar in Tactical | slide it |
+| Slide up or down on the transporter console (Normal and Hard) | beam down, once the team is on the pads |
 | Swipe on the open tricorder | up or down: turn the page; sideways: next or previous reading |
 | Double tap during a film, the logo, the legal screen or the credits | skip it (same as Esc) |
 | Double tap while a tune or a spoken line holds up the game | skip it |
@@ -87,7 +88,7 @@ Touch controls (still being improved):
 | Swipe up from the bottom edge | leaves the app, as in any app; the game ignores it |
 | Back button | Esc (opens the options menu) |
 
-To update, install the newer APK over the old one. Your saves stay. Uninstalling the app removes its saves.
+To update, install the newer APK over the old one. Your saves stay. When you uninstall the app, Android 10 and newer asks whether to keep the app data: say yes to keep your saves.
 
 ## Install on iPhone and iPad (sideload, untested)
 
@@ -124,6 +125,10 @@ An Xbox-style controller works on every platform, and the Steam Deck's own contr
 When you type a save name, B deletes a letter. On Steam Deck the on-screen keyboard opens for the name.
 
 On Steam Deck, ROG Ally, Legion Go and MSI Claw the game starts in full screen. F11 switches between window and full screen, and the game remembers your choice.
+
+## Mouse wheel
+
+The wheel scrolls reply lists, texts and other lists. The 1995 game had no wheel support; this is a deliberate addition.
 
 ## Dialogue text
 
