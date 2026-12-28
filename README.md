@@ -119,11 +119,14 @@ An Xbox-style controller works on every platform, and the Steam Deck's own contr
 |---|---|
 | Left stick | move the pointer |
 | Right stick | move the pointer slowly, for small targets; in Tactical: steer the ship |
-| D-pad | move the pointer one step |
+| D-pad | move the pointer one step; over a list: scroll it; in a reply list: go from reply to reply; on the open tricorder: turn the page or the reading |
 | A | left click (hold to drag) |
-| B | right click |
+| B | right click; on away missions: put back the item you hold |
 | X, Start or Back | Esc (opens the options menu) |
-| Y | when typing a save name: save |
+| Y | on away missions: next team member; when typing a save name: save |
+| RT / LT (away missions) | next / previous action (look, use, talk, walk) |
+| RB / LB (away missions) | take the next / previous inventory item into your hand |
+| Hold a stick pressed in (away missions) | run |
 | RT / LT (Tactical) | faster / slower |
 | LB / RB (Tactical) | roll the ship |
 | Press the right stick (Tactical) | stop the ship |
@@ -134,7 +137,7 @@ On Steam Deck, ROG Ally, Legion Go and MSI Claw the game starts in full screen. 
 
 ## Mouse wheel
 
-The wheel scrolls reply lists, texts and other lists. The 1995 game had no wheel support; this is a deliberate addition.
+The wheel scrolls reply lists, texts and other lists. On away missions, away from any list, it changes the action (look, use, talk, walk). The 1995 game had no wheel support; this is a deliberate addition.
 
 ## Dialogue text
 
