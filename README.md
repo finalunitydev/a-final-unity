@@ -92,7 +92,7 @@ Touch controls (still being improved):
 | Drag a held item to the inventory bar (away missions) | put it back |
 | Three-finger tap | voice filter: off, soft or strong (starts at soft) |
 | Swipe up from the bottom edge | leaves the app, as in any app; the game ignores it |
-| Back button | Esc (opens the options menu) |
+| Back button | Esc (opens the options menu, closes the comm port's list) |
 
 To update, install the newer APK over the old one. Your saves stay. When you uninstall the app, Android 10 and newer asks whether to keep the app data: say yes to keep your saves.
 
@@ -119,14 +119,15 @@ An Xbox-style controller works on every platform, and the Steam Deck's own contr
 |---|---|
 | Left stick | move the pointer |
 | Right stick | move the pointer slowly, for small targets; in Tactical: steer the ship |
-| D-pad | move the pointer one step; over a list: scroll it; in a reply list: go from reply to reply; on the open tricorder: turn the page or the reading |
+| D-pad | move the pointer one step; in a list: move the choice or scroll it; in a reply list: go from reply to reply; on the open tricorder: turn the page or the reading; on the Computer screen: go from topic to topic; in Engineering and Tactical: change the tab; over a slider: move it |
 | A | left click (hold to drag) |
-| B | right click; on away missions: put back the item you hold |
+| B | right click; on away missions: put back the item you hold; closes the comm port's list |
 | X, Start or Back | Esc (opens the options menu) |
 | Y | on away missions: next team member; when typing a save name: save |
 | RT / LT (away missions) | next / previous action (look, use, talk, walk) |
 | RB / LB (away missions) | take the next / previous inventory item into your hand |
 | Hold a stick pressed in (away missions) | run |
+| A twice on a tactic (Tactical) | engage it |
 | RT / LT (Tactical) | faster / slower |
 | LB / RB (Tactical) | roll the ship |
 | Press the right stick (Tactical) | stop the ship |
