@@ -86,7 +86,7 @@ Touch controls (still being improved):
 | Double tap during a film, the logo, the legal screen or the credits | skip it (same as Esc) |
 | Double tap while a tune or a spoken line holds up the game | skip it |
 | Tap while someone speaks | skip the line; dragging or holding a finger does not skip it |
-| Second tap while the crew walks (away missions) | run |
+| Double tap, or a second tap while the crew walks (away missions) | run |
 | Two-finger tap | Esc; on away missions: puts back the item you hold, or closes an open menu or line |
 | Hold one finger, then tap or swipe with a second (away missions) | change the action (look, use, talk, walk) |
 | Drag a held item to the inventory bar (away missions) | put it back |
@@ -127,6 +127,7 @@ An Xbox-style controller works on every platform, and the Steam Deck's own contr
 | RT / LT (away missions) | next / previous action (look, use, talk, walk) |
 | RB / LB (away missions) | take the next / previous inventory item into your hand |
 | Hold a stick pressed in (away missions) | run |
+| A twice while the crew walks (away missions) | run |
 | A twice on a tactic (Tactical) | engage it |
 | RT / LT (Tactical) | faster / slower |
 | LB / RB (Tactical) | roll the ship |
@@ -136,9 +137,11 @@ When you type a save name, B deletes a letter and Y saves. On Android, Steam Dec
 
 On Steam Deck, ROG Ally, Legion Go and MSI Claw the game starts in full screen. F11 switches between window and full screen, and the game remembers your choice.
 
-## Mouse wheel
+## Mouse
 
-The wheel scrolls reply lists, texts and other lists. On away missions, away from any list, it changes the action (look, use, talk, walk). The 1995 game had no wheel support; this is a deliberate addition.
+On away missions, double-click to make the team run to where you clicked. A right click changes the action (look, use, talk, walk); with an item in hand it only puts the item back.
+
+The wheel scrolls reply lists, texts and other lists. On away missions, away from any list, it changes the action (look, use, talk, walk). The 1995 game had no wheel support and no double click to run; these are deliberate additions.
 
 ## Dialogue text
 
