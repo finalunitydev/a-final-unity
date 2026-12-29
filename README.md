@@ -92,7 +92,7 @@ Touch controls (still being improved):
 | Drag a held item to the inventory bar (away missions) | put it back |
 | Three-finger tap | voice filter: off, soft or strong (starts at soft) |
 | Swipe up from the bottom edge | leaves the app, as in any app; the game ignores it |
-| Back button | Esc (opens the options menu, closes the comm port's list) |
+| Back button | Esc (opens the options menu, closes the comm port's list and boxes that have no Cancel button) |
 
 To update, install the newer APK over the old one. Your saves stay. When you uninstall the app, Android 10 and newer asks whether to keep the app data: say yes to keep your saves.
 
@@ -120,8 +120,8 @@ An Xbox-style controller works on every platform, and the Steam Deck's own contr
 | Left stick | move the pointer |
 | Right stick | move the pointer slowly, for small targets; in Tactical: steer the ship |
 | D-pad | move the pointer one step; in a list: move the choice or scroll it; in a reply list: go from reply to reply; on the open tricorder: turn the page or the reading; on the Computer screen: go from topic to topic; in Engineering and Tactical: change the tab; over a slider: move it |
-| A | left click (hold to drag) |
-| B | right click; on away missions: put back the item you hold; closes the comm port's list |
+| A | left click (hold to drag); on a row of the save list on Android, Steam Deck and Windows handhelds: open the on-screen keyboard |
+| B | right click; on away missions: put back the item you hold; closes the comm port's list and boxes that have no Cancel button |
 | X, Start or Back | Esc (opens the options menu) |
 | Y | on away missions: next team member; when typing a save name: save |
 | RT / LT (away missions) | next / previous action (look, use, talk, walk) |
@@ -132,7 +132,7 @@ An Xbox-style controller works on every platform, and the Steam Deck's own contr
 | LB / RB (Tactical) | roll the ship |
 | Press the right stick (Tactical) | stop the ship |
 
-When you type a save name, B deletes a letter. On Steam Deck the on-screen keyboard opens for the name.
+When you type a save name, B deletes a letter and Y saves. On Android, Steam Deck and Windows handhelds, A on a row of the list opens the on-screen keyboard.
 
 On Steam Deck, ROG Ally, Legion Go and MSI Claw the game starts in full screen. F11 switches between window and full screen, and the game remembers your choice.
 
