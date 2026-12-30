@@ -156,7 +156,16 @@ The text of spoken lines starts turned off. To read along, open the options menu
 
 Updating or reinstalling never removes saves. On Android the saves are inside the app and cannot be opened from a file manager. On iPhone and iPad they are in the Files app under **On My iPhone** (or **On My iPad**) **> A Final Unity > AFU > saves**, and deleting the app deletes them.
 
-**Original DOS saves:** copy `SAVEGAME.1` to `SAVEGAME.9` (and `SAVEGAME.IDX`, if you have it) into the saves folder. They show up in the game's load list.
+**Original DOS saves:** you can go on playing saves from the 1995 game.
+
+1. In the folder where the DOS game is installed (with DOSBox: inside the folder you use as drive C), open the `SAVEGAME` folder.
+2. Copy `SAVEGAME.1` to `SAVEGAME.9`, as many as you have, into the saves folder above. Copy `SAVEGAME.IDX` too: it holds the names of the saves. Without it they still load, but show as "slot 1", "slot 2" and so on.
+3. Start the game, press Esc and open the load list. These saves are marked **DOS**.
+
+- **Your saves from this version are safe.** They have other file names (`SAVEGAME_NATIVE.1` and so on, with their own names list), so copying DOS files in never changes them.
+- **A DOS save is missing from the list?** It only shows when the same slot has no save from this version. Rename the DOS file to a free number, for example `SAVEGAME.1` to `SAVEGAME.7`. The name in the list may then be wrong, but the save loads the same.
+- **Adding saves from a second DOS install?** If Windows asks to replace a file, give one of the two a free number first, or the older one is lost. Replacing `SAVEGAME.IDX` only changes the names shown for DOS saves.
+- Once a DOS save is loaded, save it again in the game. It is then a normal save of this version, and the DOS file stays as it was.
 
 ## Reporting problems
 
