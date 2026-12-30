@@ -21,7 +21,7 @@ This is a fan project. It is not affiliated with or endorsed by the owners of St
 
 ## Download
 
-Get the newest version from [Releases](../../releases). Versions marked **Pre-release** are release candidates for testing.
+Get the newest version from [Releases](../../releases). Versions marked **Pre-release** are release candidates for testing. Each download is about 620 MB.
 
 ## Install on Windows
 
@@ -29,7 +29,7 @@ The installer is not signed, so Windows does not know who made it and warns you 
 
 1. Download `afu-setup-<version>.exe`. If the browser says the file is not commonly downloaded, choose to keep it (in Edge: the **...** menu next to the download, then **Keep**).
 2. Run it. If a blue **Windows protected your PC** window appears, click **More info**, then **Run anyway**.
-3. Windows asks whether to allow an app from an **unknown publisher** to make changes. Click **Yes**. The game installs to `Program Files\A Final Unity`, which needs administrator rights.
+3. Windows asks whether to allow an app from an **unknown publisher** to make changes. Click **Yes**. The game installs to `Program Files\A Final Unity`, which needs administrator rights: if your Windows account is not an administrator, Windows asks for an administrator's name and password instead.
 4. Start **A Final Unity** from the Start menu. The version shows in the window title.
 
 If there is no **Run anyway** button, Smart App Control may be on (Windows 11: **Windows Security > App & browser control**). It blocks unsigned apps.
