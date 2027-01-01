@@ -137,6 +137,15 @@ When you type a save name, B deletes a letter and Y saves. On Android, Steam Dec
 
 On Steam Deck, ROG Ally, Legion Go and MSI Claw the game starts in full screen. F11 switches between window and full screen, and the game remembers your choice.
 
+## Window
+
+Drag an edge or corner to resize the window. It keeps the shape of the picture, so no black bars appear.
+
+- **F11** (or Alt+Enter): full screen and back.
+- **Shift+F11** (Windows and Linux): hide or show the title bar and border. Without them, hold **Alt** and drag with the left mouse button to move the window, and drag its outer edge to resize it.
+
+The game remembers the size, the place and both choices. To allow any window shape, with black bars, close the game and set `KeepShape=0` in `afu.ini` (in the `AFU` folder that also holds `saves`).
+
 ## Mouse
 
 On away missions, double-click to make the team run to where you clicked. A right click changes the action (look, use, talk, walk); with an item in hand it only puts the item back.
@@ -159,7 +168,7 @@ Updating or reinstalling never removes saves. On Android the saves are inside th
 **Original DOS saves:** you can go on playing saves from the 1995 game.
 
 1. In the folder where the DOS game is installed (with DOSBox: inside the folder you use as drive C), open the `SAVEGAME` folder.
-2. Copy `SAVEGAME.1` to `SAVEGAME.9`, as many as you have, into the saves folder above. Copy `SAVEGAME.IDX` too: it holds the names of the saves. Without it they still load, but show as "slot 1", "slot 2" and so on.
+2. Copy `SAVEGAME.1` to `SAVEGAME.9`, as many as you have, into the saves folder above. Copy `SAVEGAME.IDX` too: it holds the names of the saves. Without it they still load, but show as "Save Game 1", "Save Game 2" and so on.
 3. Start the game, press Esc and open the load list. These saves are marked **DOS**.
 
 - **Your saves from this version are safe.** They have other file names (`SAVEGAME_NATIVE.1` and so on, with their own names list), so copying DOS files in never changes them.
