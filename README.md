@@ -9,9 +9,9 @@ To recreate *Star Trek: The Next Generation - A Final Unity* (1995) as an identi
 Today the only way to play the original is inside a DOS emulator such as DOSBox. That means finding and mounting a CD image, editing configuration files, and tuning the emulated speed by hand until the game neither crawls nor races. Even then the 1995 game's own crashes and freezes are still there, and there is no practical way to play on a phone or tablet. This port needs none of that: install it and play. It runs natively on Windows, Mac, Linux, Android and iOS.
 
 **What this project is:**
-- **An identical copy.** Every scene, conversation, puzzle and battle is checked against the original game running side by side. If ours plays differently, we treat it as a bug.
+- **A faithful copy.** Every scene, conversation, puzzle and battle is checked against the original game running side by side. If ours plays differently, we treat it as a bug.
 - **The original art, sound and story,** exactly as they shipped in 1995.
-- **The original's bugs fixed.** Crashes, freezes, dead ends and glitches in the 1995 game are repaired, so a playthrough can always be finished. Everything that worked in the original is left exactly as it was.
+- **The original's bugs fixed, and nothing else changed.** Crashes, freezes, dead ends and glitches in the 1995 game are repaired, so a playthrough can always be finished. Everything that worked in the original is left exactly as it was.
 
 **What this project is not:**
 - It is not a remake or a remaster.
